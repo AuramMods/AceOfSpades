@@ -1,0 +1,42 @@
+# Gradle outputs and caches
+.gradle/
+build/
+*.class
+
+# Minecraft runtime files
+run/
+runs/
+logs/
+crash-reports/
+
+# Build logs and JVM dumps
+*.log
+*.hprof
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+*.ipr
+*.iws
+bin/
+out/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Python tooling
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local working files (asset sources, renders, scratch output)
+work/
+*.blend1
