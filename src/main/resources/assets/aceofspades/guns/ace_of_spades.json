@@ -1,0 +1,117 @@
+{
+  "parts": [
+    {
+      "name": "frame",
+      "model": "aceofspades:gun/ace_of_spades/frame",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "crane",
+      "model": "aceofspades:gun/ace_of_spades/crane",
+      "pivot": [
+        -0.018,
+        0.035,
+        -0.0575
+      ]
+    },
+    {
+      "name": "cylinder",
+      "model": "aceofspades:gun/ace_of_spades/cylinder",
+      "pivot": [
+        0.0,
+        0.072,
+        -0.0575
+      ],
+      "parent": "crane"
+    },
+    {
+      "name": "hammer",
+      "model": "aceofspades:gun/ace_of_spades/hammer",
+      "pivot": [
+        0.0,
+        0.09,
+        0.02
+      ]
+    },
+    {
+      "name": "trigger",
+      "model": "aceofspades:gun/ace_of_spades/trigger",
+      "pivot": [
+        0.0,
+        0.026,
+        -0.035
+      ]
+    },
+    {
+      "name": "sight_insert",
+      "model": "aceofspades:gun/ace_of_spades/sight_insert",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fullbright": true
+    }
+  ],
+  "attachments": {
+    "muzzle": [
+      0.0,
+      0.096,
+      -0.312
+    ],
+    "sight": [
+      0.0,
+      0.13,
+      -0.016
+    ],
+    "grip": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "eject": [
+      0.0,
+      0.072,
+      -0.015
+    ]
+  },
+  "icon": "aceofspades:item/ace_of_spades_icon",
+  "animations": "aceofspades:animations/ace_of_spades.json",
+  "first_person": {
+    "hip": {
+      "translation": [
+        0.19,
+        -0.2,
+        -0.38
+      ],
+      "rotation": [
+        1.5,
+        4.0,
+        0.0
+      ],
+      "scale": 1.0
+    },
+    "ads": {
+      "distance": 0.26,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0
+    },
+    "kick_back": 0.045,
+    "kick_pitch": 10.0,
+    "kick_seconds": 0.2,
+    "equip_seconds": 0.3
+  },
+  "muzzle_flash": {
+    "texture": "aceofspades:textures/effect/muzzle_flash.png",
+    "size": 0.16,
+    "ticks": 2
+  }
+}

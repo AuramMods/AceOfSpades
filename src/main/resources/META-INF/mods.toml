@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/AuramMods/AceOfSpades/issues"
+
+[[mods]]
+modId="aceofspades"
+version="${version}"
+displayName="Ace of Spades"
+authors="Arcane Arts"
+description='''
+Data-driven hitscan guns for Auram. Server-authoritative hits, PvP, perks, and swappable
+OBJ/PNG/OGG presentation through resource packs.
+'''
+
+[[dependencies.aceofspades]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aceofspades]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

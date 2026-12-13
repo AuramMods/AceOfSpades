@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "model": "aceofspades:models/gun/ace_of_spades/crane.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "textures": {
+    "gun": "aceofspades:gun/ace_of_spades",
+    "particle": "aceofspades:gun/ace_of_spades"
+  }
+}
