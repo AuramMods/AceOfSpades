@@ -1,0 +1,21 @@
+{
+  "item.aceofspades.ace_of_spades": "Ace of Spades",
+  "tooltip.aceofspades.magazine": "Magazine: %s / %s",
+  "tooltip.aceofspades.stats": "%s damage · %s RPM",
+  "tooltip.aceofspades.ammo": "Ammo: %s",
+  "tooltip.aceofspades.empowered": "Empowered rounds: %s",
+  "key.categories.aceofspades": "Ace of Spades",
+  "key.aceofspades.reload": "Reload gun",
+  "death.attack.aceofspades.bullet": "%1$s was shot",
+  "death.attack.aceofspades.bullet.player": "%1$s was shot by %2$s",
+  "death.attack.aceofspades.bullet.item": "%1$s was shot by %2$s using %3$s",
+  "death.attack.aceofspades.gun_explosion": "%1$s was caught in a blast",
+  "death.attack.aceofspades.gun_explosion.player": "%1$s was caught in %2$s's blast",
+  "death.attack.aceofspades.gun_explosion.item": "%1$s was caught in %2$s's blast from %3$s",
+  "subtitles.aceofspades.gun.fire": "Gunshot",
+  "subtitles.aceofspades.gun.reload": "Gun reloads",
+  "subtitles.aceofspades.gun.dry": "Gun clicks empty",
+  "subtitles.aceofspades.gun.equip": "Gun drawn",
+  "subtitles.aceofspades.hit": "Hit confirmed",
+  "subtitles.aceofspades.explosion": "Blast"
+}

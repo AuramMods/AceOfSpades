@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "art.arcane.aceofspades.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "aceofspades.refmap.json",
+  "mixins": [],
+  "client": ["client.MouseHandlerMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

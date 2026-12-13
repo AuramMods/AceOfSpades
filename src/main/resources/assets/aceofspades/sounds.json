@@ -1,0 +1,83 @@
+{
+  "ace_of_spades.fire": {
+    "sounds": [
+      {
+        "name": "aceofspades:ace_of_spades/fire",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.gun.fire"
+  },
+  "ace_of_spades.fire_far": {
+    "sounds": [
+      {
+        "name": "aceofspades:ace_of_spades/fire_far",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.gun.fire"
+  },
+  "ace_of_spades.reload": {
+    "sounds": [
+      {
+        "name": "aceofspades:ace_of_spades/reload",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.gun.reload"
+  },
+  "ace_of_spades.dry": {
+    "sounds": [
+      {
+        "name": "aceofspades:ace_of_spades/dry",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.gun.dry"
+  },
+  "ace_of_spades.equip": {
+    "sounds": [
+      {
+        "name": "aceofspades:ace_of_spades/equip",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.gun.equip"
+  },
+  "hit": {
+    "sounds": [
+      {
+        "name": "aceofspades:hit",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.hit"
+  },
+  "hit_precision": {
+    "sounds": [
+      {
+        "name": "aceofspades:hit_precision",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.hit"
+  },
+  "kill": {
+    "sounds": [
+      {
+        "name": "aceofspades:kill",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.hit"
+  },
+  "explosion": {
+    "sounds": [
+      {
+        "name": "aceofspades:explosion",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aceofspades.explosion"
+  }
+}
